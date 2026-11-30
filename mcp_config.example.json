@@ -1,0 +1,135 @@
+{
+  "mcpServers": {
+    "meta-ads": {
+      "serverUrl": "https://mcp.facebook.com/ads",
+      "headers": {
+        "Authorization": "<SEU_AUTHORIZATION>"
+      }
+    },
+    "firecrawl": {
+      "args": [
+        "-y",
+        "firecrawl-mcp"
+      ],
+      "command": "npx.cmd",
+      "env": {
+        "FIRECRAWL_API_KEY": "<SEU_FIRECRAWL_API_KEY>"
+      }
+    },
+    "n8n-mcp": {
+      "args": [
+        "-y",
+        "n8n-mcp"
+      ],
+      "command": "npx.cmd",
+      "env": {
+        "DISABLE_CONSOLE_OUTPUT": "true",
+        "LOG_LEVEL": "error",
+        "MCP_MODE": "stdio",
+        "N8N_API_KEY": "<SEU_N8N_API_KEY>",
+        "N8N_API_URL": "https://seu-n8n.exemplo.com",
+        "N8N_BASE_URL": "https://seu-n8n.exemplo.com"
+      }
+    },
+    "stitch": {
+      "headers": {
+        "X-Goog-Api-Key": "<SEU_X_GOOG_API_KEY>"
+      },
+      "serverUrl": "https://stitch.googleapis.com/mcp"
+    },
+    "zapi": {
+      "args": [
+        "-y",
+        "@codespar/mcp-z-api"
+      ],
+      "command": "npx.cmd",
+      "env": {
+        "ZAPI_INSTANCE_ID": "<SEU_ZAPI_INSTANCE_ID>",
+        "ZAPI_TOKEN": "<SEU_ZAPI_TOKEN>"
+      }
+    },
+    "supabase": {
+      "serverUrl": "https://mcp.supabase.com/mcp"
+    },
+    "notebooks": {
+      "command": "node",
+      "args": [
+        "%USERPROFILE%\\.antigravity-ide\\extensions\\googlecloudtools.datacloud-0.11.0-universal\\mcp_servers\\cli\\mcp_proxy_bundle.js",
+        "notebooks-antigravityide"
+      ]
+    },
+    "visualization": {
+      "command": "node",
+      "args": [
+        "%USERPROFILE%\\.antigravity-ide\\extensions\\googlecloudtools.datacloud-0.11.0-universal\\mcp_servers\\cli\\mcp_proxy_bundle.js",
+        "visualization-antigravityide"
+      ]
+    },
+    "data-agent-kit": {
+      "command": "node",
+      "args": [
+        "%USERPROFILE%\\.antigravity-ide\\extensions\\googlecloudtools.datacloud-0.11.0-universal\\mcp_servers\\cli\\mcp_proxy_bundle.js",
+        "dataAgentKit-antigravityide"
+      ]
+    },
+    "puppeteer": {
+      "command": "npx.cmd",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-puppeteer"
+      ]
+    },
+    "google-maps": {
+      "command": "npx.cmd",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-google-maps"
+      ],
+      "env": {
+        "GOOGLE_MAPS_API_KEY": "<SEU_GOOGLE_MAPS_API_KEY>"
+      }
+    },
+    "github": {
+      "command": "npx.cmd",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-github"
+      ],
+      "env": {
+        "GITHUB_PERSONAL_ACCESS_TOKEN": "<SEU_GITHUB_PERSONAL_ACCESS_TOKEN>"
+      }
+    },
+    "postgres": {
+      "command": "npx.cmd",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-postgres",
+        "<CONFIGURAR_CREDENCIAL>"
+      ]
+    },
+    "atlassian": {
+      "serverUrl": "https://mcp.atlassian.com/v2/mcp",
+      "headers": {
+        "Authorization": "<SEU_AUTHORIZATION>"
+      }
+    },
+    "playwright": {
+      "command": "npx.cmd",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--user-data-dir=%USERPROFILE%\\.gemini\\browser_profile"
+      ]
+    },
+    "chrome-devtools-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest"
+      ]
+    },
+    "miro": {
+      "url": "https://mcp.miro.com/"
+    }
+  }
+}

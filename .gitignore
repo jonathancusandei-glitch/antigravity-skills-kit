@@ -1,0 +1,17 @@
+# Ignorar dependências e caches
+**/node_modules/
+**/.cache/
+**/.git/
+*.log
+*.tmp
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Proteção contra vazamento de credenciais locais
+.env
+.env.*
+mcp_config.json
+config.json
+auth.json
+mcp_oauth_tokens.json
